@@ -1,0 +1,1 @@
+[Compiling projects on macOS with modern Xcode versions](https://github.com/danielga/garrysmod_common/wiki/Compiling-projects-on-macOS-with-modern-Xcode-versions)
